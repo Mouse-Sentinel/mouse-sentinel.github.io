@@ -1,0 +1,613 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-EQNMVD1L9C"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-EQNMVD1L9C');
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Download Mouse Sentinel for Mac | Mouse Sentinel</title>
+  <meta name="description" content="Download Mouse Sentinel for macOS (Apple silicon, macOS 14.0+). Native mouse mover with built-in auto-updates. Windows version coming soon.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#0d852b">
+  <link rel="canonical" href="https://www.mousesentinel.com/download/">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg?v=3">
+  <link rel="icon" type="image/x-icon" sizes="16x16 32x32 48x48" href="/assets/favicon.ico?v=3">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png?v=3">
+  <link rel="manifest" href="/assets/site.webmanifest">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:site_name" content="Mouse Sentinel">
+  <meta property="og:url" content="https://www.mousesentinel.com/download/">
+  <meta property="og:title" content="Download Mouse Sentinel for Mac">
+  <meta property="og:description" content="Get the latest macOS release of Mouse Sentinel. Signed, notarized, and ready in seconds. Windows coming soon.">
+  <meta property="og:image" content="https://www.mousesentinel.com/assets/mouse-sentinel-og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <style>
+    :root {
+      --green: #17b333;
+      --green-dark: #0d852b;
+      --cream: #fbfaf4;
+      --paper: rgba(255, 255, 255, 0.92);
+      --ink: #1a242f;
+      --muted: #626e7d;
+      --line: rgba(26, 36, 47, 0.09);
+      --shadow: 0 22px 70px rgba(16, 24, 32, 0.11);
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; background: var(--cream); }
+
+    body {
+      margin: 0;
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", Inter, Segoe UI, sans-serif;
+      background:
+        radial-gradient(circle at 50% -12%, rgba(23, 179, 51, 0.12), transparent 34rem),
+        linear-gradient(135deg, rgba(255, 153, 109, 0.42) 0 16%, transparent 16% 100%),
+        linear-gradient(42deg, transparent 0 76%, rgba(73, 152, 255, 0.62) 76% 100%),
+        var(--cream);
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    .page {
+      width: min(1160px, calc(100% - 40px));
+      margin: 0 auto;
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      padding: 22px 0;
+    }
+
+    .brand, .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .nav-link { color: var(--muted); font-size: 15px; font-weight: 800; }
+    .nav-link:hover, .nav-link.active { color: var(--green-dark); }
+
+    .brand {
+      font-weight: 900;
+      font-size: 18px;
+    }
+
+    .mark {
+      width: 42px;
+      height: 42px;
+      filter: drop-shadow(0 8px 18px rgba(23, 179, 51, 0.22));
+    }
+
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 42px;
+      padding: 0 18px;
+      border-radius: 999px;
+      font-weight: 900;
+      font-size: 15px;
+      border: 0;
+      cursor: pointer;
+      transition: transform 180ms ease, box-shadow 180ms ease, background 180ms ease;
+    }
+
+    .button:hover { transform: translateY(-1px); }
+    .button.primary { color: #fff; background: var(--green-dark); box-shadow: 0 14px 32px rgba(13, 133, 43, 0.22); }
+    .button.secondary { color: var(--green-dark); background: rgba(23, 179, 51, 0.12); }
+    .button.disabled {
+      color: var(--muted);
+      background: rgba(26, 36, 47, 0.07);
+      box-shadow: none;
+      cursor: default;
+      pointer-events: none;
+    }
+    .button:focus-visible { outline: 3px solid #2276c9; outline-offset: 4px; }
+
+    .download-hero {
+      padding: 46px 0 36px;
+      text-align: center;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      color: var(--green-dark);
+      background: rgba(23, 179, 51, 0.1);
+      border: 1px solid rgba(23, 179, 51, 0.14);
+      border-radius: 999px;
+      padding: 8px 14px;
+      font-size: 14px;
+      font-weight: 900;
+    }
+
+    .dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: var(--green);
+      box-shadow: 0 0 0 6px rgba(23, 179, 51, 0.12);
+    }
+
+    h1 {
+      margin: 20px auto 14px;
+      max-width: 720px;
+      font-size: 54px;
+      line-height: 1.02;
+      letter-spacing: -0.02em;
+    }
+
+    .lead {
+      max-width: 600px;
+      margin: 0 auto;
+      color: var(--muted);
+      font-size: 19px;
+      line-height: 1.5;
+    }
+
+    .platforms {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 22px;
+      max-width: 940px;
+      margin: 12px auto 52px;
+    }
+
+    .platform-card {
+      display: flex;
+      flex-direction: column;
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      padding: 30px;
+      box-shadow: var(--shadow);
+    }
+
+    .platform-card.mac {
+      border-color: rgba(23, 179, 51, 0.28);
+      box-shadow: 0 24px 64px rgba(13, 133, 43, 0.12);
+    }
+
+    .platform-card.windows {
+      background: rgba(255, 255, 255, 0.72);
+    }
+
+    .platform-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+
+    .platform-id {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .os-icon {
+      display: grid;
+      place-items: center;
+      width: 52px;
+      height: 52px;
+      border-radius: 14px;
+      background: rgba(23, 179, 51, 0.12);
+      color: var(--green-dark);
+      flex: 0 0 auto;
+    }
+
+    .platform-card.windows .os-icon {
+      background: rgba(26, 36, 47, 0.07);
+      color: var(--muted);
+    }
+
+    .platform-title {
+      margin: 0;
+      font-size: 26px;
+      line-height: 1.1;
+    }
+
+    .platform-sub {
+      margin: 4px 0 0;
+      color: var(--muted);
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 800;
+      white-space: nowrap;
+    }
+
+    .badge.version {
+      color: var(--green-dark);
+      background: rgba(23, 179, 51, 0.12);
+    }
+
+    .badge.soon {
+      color: #9a5b00;
+      background: rgba(245, 158, 11, 0.15);
+    }
+
+    .platform-desc {
+      margin: 0 0 22px;
+      color: var(--muted);
+      font-size: 16px;
+      line-height: 1.55;
+    }
+
+    .spec-list {
+      list-style: none;
+      margin: 0 0 26px;
+      padding: 0;
+      display: grid;
+      gap: 10px;
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .platform-card.windows .spec-list {
+      color: var(--muted);
+    }
+
+    .spec-list li {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .spec-check {
+      display: grid;
+      place-items: center;
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      background: rgba(23, 179, 51, 0.15);
+      color: var(--green-dark);
+      font-size: 12px;
+      font-weight: 900;
+      flex: 0 0 auto;
+    }
+
+    .platform-card.windows .spec-check {
+      background: rgba(26, 36, 47, 0.08);
+      color: var(--muted);
+    }
+
+    .platform-cta {
+      margin-top: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .platform-cta .button {
+      width: 100%;
+      min-height: 54px;
+      font-size: 17px;
+      border-radius: 12px;
+    }
+
+    .cta-meta {
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .cta-meta a {
+      color: var(--green-dark);
+      font-weight: 800;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .steps-section {
+      max-width: 940px;
+      margin: 0 auto 64px;
+      padding-top: 36px;
+      border-top: 1px solid var(--line);
+    }
+
+    .steps-section h2 {
+      margin: 0 0 20px;
+      font-size: 28px;
+      line-height: 1.15;
+    }
+
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .step-card {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 20px;
+    }
+
+    .step-num {
+      display: grid;
+      place-items: center;
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: var(--green);
+      color: #fff;
+      font-size: 14px;
+      font-weight: 900;
+      margin-bottom: 12px;
+    }
+
+    .step-card h3 {
+      margin: 0 0 6px;
+      font-size: 17px;
+    }
+
+    .step-card p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.5;
+    }
+
+    footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      padding: 26px 0 34px;
+      color: var(--muted);
+      border-top: 1px solid var(--line);
+      font-size: 14px;
+      flex-wrap: wrap;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 18px;
+      flex-wrap: wrap;
+      font-weight: 800;
+    }
+
+    @media (max-width: 820px) {
+      .platforms, .steps-grid { grid-template-columns: 1fr; }
+      h1 { font-size: 40px; }
+      .lead { font-size: 17px; }
+    }
+
+    @media (max-width: 620px) {
+      .page { width: min(100% - 24px, 1160px); }
+      .brand span { display: none; }
+      .nav-link { display: none; }
+      .platform-card { padding: 22px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <nav class="nav" aria-label="Main navigation">
+      <a class="brand" href="/" aria-label="Mouse Sentinel home">
+        <svg class="mark" viewBox="0 0 1447 1799" role="img" aria-label="Mouse Sentinel shield logo">
+          <defs>
+            <linearGradient id="msShieldL" x1="1.1992e-06" y1="296.386" x2="723.095" y2="1798.4" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#5BD149"/>
+              <stop offset="1" stop-color="#2FAA5B"/>
+            </linearGradient>
+            <linearGradient id="msShieldR" x1="1084.64" y1="0" x2="1084.64" y2="1798.4" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#279549"/>
+              <stop offset="1" stop-color="#339B53"/>
+            </linearGradient>
+            <g id="sentinel-shield">
+              <path d="M723.095 1798.4V0L0 276.81C0 276.81 -0.00421672 645.728 4.2317 978.908C21.3139 1092.33 49.8533 1198.98 95.7837 1280.17C316.132 1669.72 723.095 1798.4 723.095 1798.4Z" fill="url(#msShieldL)"/>
+              <path d="M723.093 1798.4V0L1446.19 276.81C1446.19 276.81 1446.19 645.728 1441.96 978.908C1424.87 1092.33 1396.33 1198.98 1350.4 1280.17C1130.06 1669.72 723.093 1798.4 723.093 1798.4Z" fill="url(#msShieldR)"/>
+              <ellipse cx="405.393" cy="688.507" rx="317.843" ry="329.652" fill="#FCF7EC"/>
+              <ellipse cx="317.843" cy="329.652" rx="317.843" ry="329.652" transform="matrix(-1 0 0 1 1360.47 358.854)" fill="#FCF7EC"/>
+              <ellipse cx="412.305" cy="712.905" rx="234.781" ry="243.504" fill="#FDC6BB"/>
+              <ellipse cx="234.781" cy="243.504" rx="234.781" ry="243.504" transform="matrix(-1 0 0 1 1270.49 469.4)" fill="#FDC6BB"/>
+              <ellipse cx="429.904" cy="740.256" rx="153.252" ry="158.946" fill="#FDB4AB"/>
+              <ellipse cx="153.252" cy="158.946" rx="153.252" ry="158.946" transform="matrix(-1 0 0 1 1171.37 581.311)" fill="#FDB4AB"/>
+              <path d="M1090.83 910.059C1090.83 1060.51 842.708 1420.8 726.987 1420.8C611.266 1420.8 358.742 1060.51 358.742 910.059C358.742 834.567 376.348 734.609 439.277 685.271C501.759 636.282 631.9 594.445 726.987 594.445C827.652 594.445 963.631 631.127 1026.79 685.271C1083.38 733.78 1090.83 838.963 1090.83 910.059Z" fill="#F5F0E4"/>
+              <circle cx="727.242" cy="1358.26" r="69.9214" fill="#222222"/>
+              <circle cx="79.5337" cy="79.5337" r="79.5337" transform="matrix(-1 0 0 1 954.307 880.637)" fill="#222222"/>
+              <circle cx="26.5896" cy="26.5896" r="26.5896" transform="matrix(-1 0 0 1 884.164 899.18)" fill="white"/>
+              <circle cx="10.2104" cy="10.2104" r="10.2104" transform="matrix(-1 0 0 1 930.49 978.271)" fill="white"/>
+              <circle cx="571.415" cy="960.17" r="79.5337" fill="#222222"/>
+              <circle cx="588.613" cy="925.769" r="26.5896" fill="white"/>
+              <circle cx="525.908" cy="988.481" r="10.2104" fill="white"/>
+              <path d="M910.814 1177.4L1144.49 1136.2" stroke="black" stroke-width="30" stroke-linecap="round"/>
+              <path d="M910.072 1230.9L1145.22 1272.36" stroke="black" stroke-width="30" stroke-linecap="round"/>
+              <path d="M535.377 1177.39L301.706 1136.19" stroke="black" stroke-width="30" stroke-linecap="round"/>
+              <path d="M536.119 1230.89L300.969 1272.35" stroke="black" stroke-width="30" stroke-linecap="round"/>
+            </g>
+          </defs>
+          <use href="#sentinel-shield"></use>
+        </svg>
+        <span>Mouse Sentinel</span>
+      </a>
+      <div class="nav-actions">
+        <a class="nav-link active" href="/download/">Download</a>
+        <a class="nav-link" href="/guides/">Guides</a>
+        <a class="button secondary" href="/login">Login</a>
+        <a class="button primary" href="https://buy.stripe.com/3cIcN5bks0TZ8hv3Pm5J600">Buy now</a>
+      </div>
+    </nav>
+
+    <main>
+      <section class="download-hero" aria-labelledby="download-title">
+        <div class="eyebrow"><span class="dot"></span> Latest releases</div>
+        <h1 id="download-title">Download Mouse Sentinel.</h1>
+        <p class="lead">Try it free with 10-minute sessions, or sign in with your purchase email inside the app to unlock unlimited use.</p>
+      </section>
+
+      <section class="platforms" aria-label="Available platforms">
+        <article class="platform-card mac">
+          <div class="platform-top">
+            <div class="platform-id">
+              <div class="os-icon" aria-hidden="true">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.32c.66-.8 1.11-1.91.99-3.02-.96.04-2.12.64-2.81 1.44-.61.71-1.15 1.84-1.01 2.93 1.07.08 2.17-.55 2.83-1.35z"/>
+                </svg>
+              </div>
+              <div>
+                <h2 class="platform-title">macOS</h2>
+                <p class="platform-sub">Apple silicon (M1–M4)</p>
+              </div>
+            </div>
+            <span class="badge version" id="mac-version-badge">v1.0</span>
+          </div>
+
+          <p class="platform-desc">Native SwiftUI utility built for macOS. Lives quietly in your menu bar, keeps your Mac awake, and updates itself in one click.</p>
+
+          <ul class="spec-list">
+            <li><span class="spec-check">✓</span>Requires macOS 14.0 (Sonoma) or later</li>
+            <li><span class="spec-check">✓</span>Developer ID signed &amp; Apple notarized</li>
+            <li><span class="spec-check">✓</span>Built-in automatic background updates</li>
+          </ul>
+
+          <div class="platform-cta">
+            <a class="button primary" id="mac-download-btn" href="https://api.mousesentinel.com/updates/mac/MouseSentinel-1.0.dmg">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                <polyline points="7 10 12 15 17 10"/>
+                <line x1="12" y1="15" x2="12" y2="3"/>
+              </svg>
+              <span id="mac-download-label">Download for Mac</span>
+            </a>
+            <div class="cta-meta" id="mac-download-meta">MouseSentinel-1.0.dmg · Free to try, $9.99 a year</div>
+          </div>
+        </article>
+
+        <article class="platform-card windows">
+          <div class="platform-top">
+            <div class="platform-id">
+              <div class="os-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M3 5.55 10.35 4.5v7.1H3V5.55zm0 12.9 7.35 1.05v-7.05H3v6zm8.2 1.17L21 21v-8.55h-9.8v7.17zm0-15.24v7.22H21V3l-9.8 1.38z"/>
+                </svg>
+              </div>
+              <div>
+                <h2 class="platform-title">Windows</h2>
+                <p class="platform-sub">Windows 10 &amp; 11</p>
+              </div>
+            </div>
+            <span class="badge soon">Coming soon</span>
+          </div>
+
+          <p class="platform-desc">A native Windows version of Mouse Sentinel is in development—bringing the same lightweight cursor movement and countdown timer to PC.</p>
+
+          <ul class="spec-list">
+            <li><span class="spec-check">•</span>Native Windows 10 &amp; 11 support</li>
+            <li><span class="spec-check">•</span>Adjustable 5–60 second interval</li>
+            <li><span class="spec-check">•</span>Same annual license model</li>
+          </ul>
+
+          <div class="platform-cta">
+            <span class="button disabled" aria-disabled="true">Coming soon</span>
+            <div class="cta-meta">Want early access? <a href="mailto:hey@mousesentinel.com?subject=Mouse%20Sentinel%20for%20Windows">Let us know</a></div>
+          </div>
+        </article>
+      </section>
+
+      <section class="steps-section" aria-labelledby="install-title">
+        <h2 id="install-title">Getting started on Mac</h2>
+        <div class="steps-grid">
+          <div class="step-card">
+            <div class="step-num">1</div>
+            <h3>Drag to Applications</h3>
+            <p>Open the downloaded DMG and drag Mouse Sentinel into your Applications folder.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">2</div>
+            <h3>Allow Accessibility</h3>
+            <p>Grant Accessibility permission when prompted so Mouse Sentinel can gently nudge your cursor.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">3</div>
+            <h3>Automatic updates</h3>
+            <p>New releases download quietly in the background—click the update button in the app whenever you're ready.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <span>© <span class="copyright-year">2026</span> enobl LLC</span>
+      <div class="footer-links">
+        <a href="/download/">Download</a>
+        <a href="mailto:hey@mousesentinel.com">hey@mousesentinel.com</a>
+        <a href="/tos.html">Terms of Service</a>
+        <a href="/privacy.html">Privacy Policy</a>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    document.querySelectorAll('.copyright-year').forEach(function (el) {
+      el.textContent = new Date().getFullYear();
+    });
+
+    // Hydrate the macOS download button and version badge from the live release manifest.
+    (function () {
+      var manifestUrl = 'https://api.mousesentinel.com/updates/mac/latest.json';
+      fetch(manifestUrl, { cache: 'no-cache' })
+        .then(function (res) {
+          if (!res.ok) throw new Error('HTTP ' + res.status);
+          return res.json();
+        })
+        .then(function (data) {
+          if (!data || !data.version) return;
+          var badge = document.getElementById('mac-version-badge');
+          var btn = document.getElementById('mac-download-btn');
+          var label = document.getElementById('mac-download-label');
+          var meta = document.getElementById('mac-download-meta');
+          if (badge) badge.textContent = 'v' + data.version;
+          if (label) label.textContent = 'Download for Mac (v' + data.version + ')';
+          if (btn && data.dmgUrl) btn.href = data.dmgUrl;
+          if (meta) {
+            var filename = 'MouseSentinel-' + data.version + '.dmg';
+            if (data.dmgUrl) {
+              try {
+                var parsed = new URL(data.dmgUrl, manifestUrl);
+                var seg = parsed.pathname.split('/').pop();
+                if (seg) filename = seg;
+              } catch (_) {}
+            }
+            meta.textContent = filename + ' · Free to try, $9.99 a year';
+          }
+        })
+        .catch(function () {
+          // Keep the static fallback version and DMG link if the manifest isn't reachable.
+        });
+    })();
+  </script>
+<script src="/assets/pricing.js" defer></script>
+</body>
+</html>

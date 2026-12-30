@@ -5,7 +5,7 @@
 ## Product
 
 - [Mouse Sentinel homepage](https://www.mousesentinel.com/): Product features, current price, compatibility, instructions, and frequently asked questions.
-- Price: USD $9.99 one-time payment; no subscription.
+- Price: USD $9.99/year, or €9.99/year for European customers. Annual subscription; cancel anytime.
 - Platform: macOS 14.0 or later; current direct build is for Apple silicon.
 - Controls: Start or stop in the app or menu bar; select any movement interval from 5 to 60 seconds; view the next-movement countdown.
 - Permission: Accessibility or post-event access is required for cursor control.
